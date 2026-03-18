@@ -1,6 +1,6 @@
-- 👋 Hi, I’m @1255-05
-- 👀 I’m interested in ...research, coding and learning new things.
-- 🌱 I’m currently learning ...java basics.
+- 👋 Hi, I’m @Laasya Kolli
+- 👀 I’m interested in ...research, coding, HR, agile devlopment and learning new things.
+- 🌱 I’m currently learning ...java, python nd sql.
 - 💞️ I’m looking to collaborate on ...projects, courses and internships with certifications.
 - 📫 How to reach me ...
 - 😄 Pronouns: ...
